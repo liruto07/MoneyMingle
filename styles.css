@@ -22,7 +22,9 @@ nav{
 
 .btn{
     display: inline-block;
-    marhin-top: 20px;
-    
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #1e2a38;
+
 }
 

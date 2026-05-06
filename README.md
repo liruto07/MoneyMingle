@@ -1,16 +1,16 @@
-💰 MoneyMingle
-📌 Project Description
+ MoneyMingle
+ Project Description
 
 MoneyMingle is a simple personal finance web application that helps users track their income and expenses in an easy and interactive way. The system allows users to record transactions, view their balance, and manage their money more effectively.
 
 The goal of this project is to demonstrate core front-end development concepts such as form handling, DOM manipulation, and data storage using JavaScript.
 
-⚙️ How It Works
-The user enters transaction details (income or expense)
-The system captures the input using an HTML form
-JavaScript processes the data and updates the balance
-Transactions are displayed dynamically on the page
-Users can delete transactions if needed
+How It Works
+1.The user enters transaction details (income or expense)
+2.The system captures the input using an HTML form
+3.JavaScript processes the data and updates the balance
+4.Transactions are displayed dynamically on the page
+5.Users can delete transactions if needed
 
 Features
 Add income and expense entries
@@ -19,17 +19,17 @@ Track transaction history
 Delete unwanted transactions
 Simple and user-friendly interface
 
-👩‍💻 Author Information
+ Author Information
 Name: Linda Ruto
 Email:lindaruto07@gmail.com
 GitHub: https://github.com/liruto07/MoneyMingle
 
  Setup Instructions
-📋 Prerequisites
+Prerequisites
 A modern web browser (Chrome, Firefox, Edge, Safari)
 A code editor (optional, for viewing/editing files)
 
-📥 Installation
+ Installation
 Clone the repository:
 git clone https://github.com/liruto07/MoneyMingle.git
 
@@ -44,7 +44,7 @@ Right-click → “Open with Live Server” (VS Code)
 
 No additional setup is required.
 
-🧠 BDD (Behavior Driven Development)
+ BDD (Behavior Driven Development)
 Feature: Add a transaction
 
 Scenario 1: User adds a valid income
@@ -66,11 +66,11 @@ When the user clicks the delete button
 Then the transaction is removed and balance updates
 
  Technologies Used
-HTML5 – Page structure
-CSS3 – Styling and layout
-JavaScript (ES6) – Logic and interactivity
-DOM Manipulation – Dynamic updates
-Local Storage (if used) – Data persistence
+1.HTML5 – Page structure
+2.CSS3 – Styling and layout
+3.JavaScript (ES6) – Logic and interactivity
+4.DOM Manipulation – Dynamic updates
+5.Local Storage (if used) – Data persistence
 
 Project Structure
 MoneyMingle/
@@ -81,11 +81,11 @@ MoneyMingle/
 ├── README.md         # Project documentation
 
 How the System Works
-User enters transaction details
-JavaScript captures the input
-Data is stored and displayed on the UI
-Balance is recalculated automatically
-User can delete entries when needed
+1.User enters transaction details
+2.JavaScript captures the input
+3.Data is stored and displayed on the UI
+4.Balance is recalculated automatically
+5.User can delete entries when needed
 
 Live link:
  https://liruto07.github.io/MoneyMingle/
@@ -96,7 +96,7 @@ Add charts for financial analysis
 Add authentication (login/signup)
 Export transaction reports (PDF/Excel)
 
-Contact Information
+Contact Information:
 For feedback or contributions:
 Email: lindaruto07@gmail.com
 GitHub: https://github.com/liruto07
@@ -110,4 +110,4 @@ Guidance from coursework and tutorials
 Support from peers and online documentation
 
 Last Updated
-May 2026# 
+ 5th May 2026.

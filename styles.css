@@ -44,5 +44,9 @@ footer{
         flex-direction: column;
         text-align: center;
     }
+
+    nav{
+        margin-top: 10px;
+    };
     }
 }

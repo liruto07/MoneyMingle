@@ -13,3 +13,9 @@ nav{
     align-items: center;
 }
 
+.hero{
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg,#00b4db,#0083b0);
+    color: white;
+}

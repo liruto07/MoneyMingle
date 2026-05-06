@@ -45,7 +45,10 @@ nav :hover{
     border-radius: 5px;
 }
 
-
+.btn:hover{
+    background-color: #a21e70;
+    color: white;
+}
 footer{
     text-align: center;
     padding: 15px;

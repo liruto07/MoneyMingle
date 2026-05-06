@@ -87,6 +87,9 @@ Data is stored and displayed on the UI
 Balance is recalculated automatically
 User can delete entries when needed
 
+Live link:
+ https://liruto07.github.io/MoneyMingle/
+ 
  Future Improvements
 Add data persistence using localStorage or backend
 Add charts for financial analysis

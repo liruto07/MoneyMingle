@@ -35,5 +35,17 @@ footer{
     padding: 15px;
     background-color: #1e2a38;
     color: white;
+    margin-top: 30px;
+}
+
+//Responsive Design //
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
     
+    .hero {
+        padding: 60px 10px;
+    }
 }

@@ -9,15 +9,23 @@ header{
     color: white;
     padding: 20px;
     text-align: center;
-    font-weight: ;
+    font-weight:100;
 }
+
 nav{
-    background-color: #2c3e50;
+    background-color: #c0d1e2;
     color: white;
     padding: 15px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+nav :hover{
+    background-color: #39bbef;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
 }
 
 .hero{
@@ -36,6 +44,7 @@ nav{
     text-decoration: none;
     border-radius: 5px;
 }
+
 
 footer{
     text-align: center;
